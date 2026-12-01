@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Provisional citation. The manuscript is not yet peer reviewed or published."
+title: "Beyond Recent Form: Dynamic Player Ratings for Predicting Near-Future Football Performance"
+type: software
+authors:
+  - family-names: Halder
+    given-names: Rupayan
+  - family-names: Nandi
+    given-names: Apurba
+  - family-names: Das
+    given-names: "Avik Kumar"
+  - family-names: Dutta
+    given-names: Sangita
+  - family-names: "Sanchez Díaz - Casanova"
+    given-names: Alejandro
+  - family-names: "Soriano Vidal"
+    given-names: Rubén
+repository-code: "https://github.com/RupayanHalder39/beyond-recent-form"
+keywords:
+  - football analytics
+  - player rating
+  - exponential smoothing
+  - shrinkage
+  - Elo

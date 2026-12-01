@@ -1,0 +1,10 @@
+{
+  "seasons": {"188987": "train", "189951": "validation", "191644": "test"},
+  "primary_pipeline": "B_train",
+  "pipelines": ["original", "A_retro", "B_train", "B_static", "C_online", "S0_tiefix"],
+  "burn_in_quantile": 0.2,
+  "cold_start_floor": 50,
+  "horizons": [1, 2, 3, 5, 7],
+  "bootstrap_draws": 2000,
+  "seed": 42
+}

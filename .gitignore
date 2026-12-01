@@ -1,0 +1,26 @@
+# licensed or row-level data never belongs in Git
+data/*
+!data/README.md
+*.parquet
+*.sql
+*.pkl
+*.feather
+*.xlsx
+**/predictions_*
+experiments/**/data/
+experiments/sensitivity/results/case_series.csv
+experiments/sensitivity/results/case_summary.csv
+experiments/sensitivity/results/case_all_players.csv
+# first-stage outputs and generated figures
+/outputs/
+figures/generated/
+# environment and system
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+.DS_Store
+# manuscripts
+*.pdf
+*.docx
